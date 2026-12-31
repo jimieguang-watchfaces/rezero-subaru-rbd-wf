@@ -1,0 +1,43 @@
+{
+  "item": {
+    "id": "979826222518",
+    "name": "Re:Zero 菜月昴死亡回归",
+    "restype": "watchface",
+    "description": "小米手环 10 Pro 同人表盘。菜月昴主题的红黑数字时钟。显示日期、星期、电量与心率数字；背景折线仅作装饰，不是心电测量或心电记录。",
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "preview": [
+      "media/preview-01.png",
+      "media/preview-02.png",
+      "media/preview-03-ip.png"
+    ],
+    "author": [
+      {
+        "name": "HlameMastar",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1",
+      "versionCode": 1,
+      "file_name": "downloads/SubaruRBD.face",
+      "updatelogs": [
+        {
+          "version": "1",
+          "content": "首版，适配小米手环 10 Pro。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "i18n": {
+      "en": {
+        "name": "Re:Zero Subaru Return",
+        "description": "Fan-made watchface for Xiaomi Smart Band 10 Pro. Digital time, date, battery and heart rate. The red line is decorative, not an ECG."
+      }
+    }
+  }
+}
